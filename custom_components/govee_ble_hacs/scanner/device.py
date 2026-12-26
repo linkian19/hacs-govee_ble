@@ -303,6 +303,8 @@ class GoveeLight(Device):
         "H7050", "H7055",
         # --- H706x: LED strips ---
         "H7060", "H7061", "H7062", "H7065",
+        # --- H731x: copper wire string lights ---
+        "H7312",
     }
 
     def update(self, device: BLEDevice, advertisement: AdvertisementData) -> None:

@@ -95,6 +95,9 @@ H7030, H7031, H7032, H7033, H7035, H7036, H7037, H7038
 H7041, H7042, H7043, H7044, H7045, H7046, H7047,
 H7050, H7055, H7060, H7061, H7062, H7065
 
+**H731x — string lights:**
+H7312
+
 > **Note:** All light models share the same Govee GATT BLE protocol. Models inferred from the H6xxx/H7xxx product family that have not been physically tested are still expected to work, but if you run into issues please open an issue.
 
 ---
